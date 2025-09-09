@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>QuickConnect & Daily Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h2>📬 QuickConnect & 🗓 Daily Planner</h2>
+  <p class="subtitle">Clean UI · Responsive · JavaScript Powered</p>
+
+  <div class="container">
+    <!-- QuickConnect Form -->
+    <div class="form-box">
+      <h3>QuickConnect</h3>
+      <form id="contactForm"><br>
+        <input type="text" id="name" placeholder="Your Name" /></br><br>
+        <input type="email" id="email" placeholder="Your Email" /></br><br>
+        <textarea id="message" placeholder="Say something..."></textarea></br>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+    <!-- Daily Planner -->
+    <div class="form-box">
+      <h3>Daily Planner</h3>
+      <input type="text" id="taskInput" placeholder="Add your task..." />
+      <button id="addTaskBtn">+ Add</button>
+      <ul id="taskList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
